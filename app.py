@@ -1,7 +1,7 @@
 """
 ===============================================================================
  CreditPulse - Interactive Borrower Risk Classification Dashboard
- M.Tech (AIML/DSE) - Machine Learning - Assignment 2
+ Machine Learning (S2-25_AIMLCZG565) - Assignment 2
  Author: Amit Kumar Mishra (2025ac05493)
 ===============================================================================
 Loads 5 pre-trained classification pipelines (each bundling its own one-hot /

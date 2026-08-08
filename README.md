@@ -1,6 +1,6 @@
 # CreditPulse — Borrower Credit Risk Classification
 
-**Course:** M.Tech (AIML/DSE) — Machine Learning — Assignment 2
+**Course:** Machine Learning - (S2-25_AIMLCZG565) — Assignment 2
 **Author:** Amit
 
 ---

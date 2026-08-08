@@ -35,7 +35,7 @@ classification** problem: `0 = Good risk`, `1 = Bad risk`.
 
 ## c. GitHub Repository Link
 
-> `<ADD YOUR GITHUB REPO LINK HERE AFTER YOU PUSH IT>`
+> https://github.com/amitkumarmishrap/credit_risk_project
 
 ## d. Models Used
 

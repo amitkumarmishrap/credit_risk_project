@@ -27,7 +27,7 @@ st.set_page_config(page_title="CreditPulse | Risk Classifier", page_icon="\U0001
 MODEL_DIRECTORY = "model"
 TARGET_COLUMN = "credit_verdict"
 
-# Friendly label -> saved pipeline filename
+#saved pipeline filename
 MODEL_REGISTRY = {
     "Logistic Regression": "logistic_regression.joblib",
     "Decision Tree": "decision_tree.joblib",

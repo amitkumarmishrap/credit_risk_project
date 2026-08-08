@@ -1,8 +1,8 @@
 """
 ===============================================================================
  Project      : CreditPulse - Borrower Risk Classification Suite
- Course       : M.Tech (AIML/DSE) - Machine Learning - Assignment 2
- Author       : Amit
+ Course       : Machine Learning (S2-25_AIMLCZG565) - Assignment 2
+ Author       : Amit Kumar Mishra
  Description  : Trains and evaluates 5 classification models on the UCI
                 Statlog (German Credit Data) dataset to predict whether a
                 loan applicant is a GOOD or BAD credit risk.
